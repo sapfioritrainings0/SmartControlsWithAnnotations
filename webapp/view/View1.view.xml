@@ -1,0 +1,23 @@
+<mvc:View controllerName="smartcontrolswithannotations.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:smartFilterBar = "sap.ui.comp.smartfilterbar"
+    xmlns:smartTable = "sap.ui.comp.smarttable"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <content>
+    <smartFilterBar:SmartFilterBar 
+    id="smartFilterBar"
+    entitySet="Employees"
+    >
+    </smartFilterBar:SmartFilterBar>
+
+     <smartTable:SmartTable
+                id="smartTable"
+                smartFilterId="smartFilterBar"
+                entitySet="Employees"
+                enableAutoBinding="true"
+                tableType="ResponsiveTable"
+            />
+    </content>
+    </Page>
+</mvc:View>
